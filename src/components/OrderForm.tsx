@@ -23,6 +23,10 @@ export function OrderForm({
   serviceType: controlledServiceType,
   onServiceChange,
   labelLayoutJson = "",
+  productName: controlledProductName,
+  onProductNameChange,
+  notes: controlledNotes,
+  onNotesChange,
   hideButtons = false,
   buttonsOnly = false,
 }: {
@@ -31,6 +35,10 @@ export function OrderForm({
   serviceType?: ServiceType;
   onServiceChange?: (service: ServiceType) => void;
   labelLayoutJson?: string;
+  productName?: string;
+  onProductNameChange?: (v: string) => void;
+  notes?: string;
+  onNotesChange?: (v: string) => void;
   hideButtons?: boolean;
   buttonsOnly?: boolean;
 }) {
@@ -44,9 +52,20 @@ export function OrderForm({
   );
   const serviceType = controlledServiceType ?? internalServiceType;
   const [insertType, setInsertType] = useState<InsertPrintType | null>(null);
-  const [productName, setProductName] = useState("");
+  const [internalProductName, setInternalProductName] = useState("");
+  const [internalNotes, setInternalNotes] = useState("");
   const [quantity, setQuantity] = useState(100);
-  const [notes, setNotes] = useState("");
+  const productName = controlledProductName ?? internalProductName;
+  const notes = controlledNotes ?? internalNotes;
+
+  function setProductName(v: string) {
+    setInternalProductName(v);
+    onProductNameChange?.(v);
+  }
+  function setNotes(v: string) {
+    setInternalNotes(v);
+    onNotesChange?.(v);
+  }
 
   // Separate loading states for cart vs direct-submit
   const [cartLoading, setCartLoading] = useState(false);

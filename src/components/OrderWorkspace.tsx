@@ -17,6 +17,8 @@ export function OrderWorkspace({
     (defaultService as ServiceType) || "blister-strips-sachet"
   );
   const [labelLayoutJson, setLabelLayoutJson] = useState("");
+  const [labelProductName, setLabelProductName] = useState("");
+  const [labelNotes, setLabelNotes] = useState("");
 
   const isLabel = serviceType === "label-printing";
 
@@ -110,6 +112,10 @@ export function OrderWorkspace({
               serviceType={serviceType}
               onServiceChange={setServiceType}
               labelLayoutJson={labelLayoutJson}
+              productName={labelProductName}
+              onProductNameChange={setLabelProductName}
+              notes={labelNotes}
+              onNotesChange={setLabelNotes}
               hideButtons
             />
           </div>
@@ -176,6 +182,10 @@ export function OrderWorkspace({
               serviceType={serviceType}
               onServiceChange={setServiceType}
               labelLayoutJson={labelLayoutJson}
+              productName={labelProductName}
+              onProductNameChange={setLabelProductName}
+              notes={labelNotes}
+              onNotesChange={setLabelNotes}
               buttonsOnly
             />
           </div>
