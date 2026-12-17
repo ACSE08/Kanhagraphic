@@ -91,7 +91,7 @@ export default function HomePage() {
     "email": SITE.email,
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "Office No. 302, Siddharth Elegance Complex, Old Chhani Road, Nizampura",
+      "streetAddress": "Office No. 221, 2nd Floor, Siddharth Elegance Complex, Old Chhani Road, Nizampura",
       "addressLocality": "Vadodara",
       "addressRegion": "Gujarat",
       "postalCode": "390002",

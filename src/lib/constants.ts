@@ -13,7 +13,7 @@ export const SITE = {
   contactPerson: "Karan Suthar",
   gstn: "24DFRPS6567D1ZV",
   address:
-    "Office No. 302, 3rd Floor, Siddharth Elegance Complex, Old Chhani Road, Nizampura, Vadodara 390002, Gujarat, India",
+    "Office No. 221, 2nd Floor, Siddharth Elegance Complex, Old Chhani Road, Nizampura, Vadodara 390002, Gujarat, India",
   keywords: [
     "printing services Vadodara",
     "carton printing Gujarat",

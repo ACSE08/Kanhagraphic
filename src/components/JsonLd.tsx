@@ -12,7 +12,7 @@ export function JsonLd() {
     address: {
       "@type": "PostalAddress",
       streetAddress:
-        "Office No. 302, 3rd Floor, Siddharth Elegance Complex, Old Chhani Road, Nizampura",
+        "Office No. 221, 2nd Floor, Siddharth Elegance Complex, Old Chhani Road, Nizampura",
       addressLocality: "Vadodara",
       postalCode: "390002",
       addressRegion: "Gujarat",
